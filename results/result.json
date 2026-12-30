@@ -1,0 +1,17 @@
+{
+ "name": "drv4_vidar",
+ "group": "P4_DRIVE",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the constant map",
+ "metric": "val IoU of occupied cells, 0.5-2 s ahead",
+ "value": 0.1811,
+ "chance": 0.1903,
+ "first10_loss": 1.1614,
+ "last10_loss": 0.61528,
+ "gpu_h": 0.054,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:29",
+ "notes": "ViDAR (Yang et al. 2023): camera history encoder, latent rendering of the bird's-eye-view features along the rays, autoregressive future decoder conditioned on the car motion. Workshop: occupied cells instead of point clouds; per step [0.19, 0.184, 0.178, 0.172], reference [0.19, 0.191, 0.19, 0.19]; with the images of other frames 0.1790; 4905 train / 813 val windows, 10000 steps, batch 6; peak VRAM 2.2 GiB; seed 777"
+}
